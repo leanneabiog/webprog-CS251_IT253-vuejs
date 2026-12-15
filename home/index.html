@@ -1,57 +1,500 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My first Vue page</title>
-  <link rel="stylesheet" href="css/style.css?version=0.1">
-  <link rel="stylesheet" href="css/css-grid.css?version=0.1">
-  <link rel="stylesheet" href="css/flexbox.css?version=0.1">
-  <link rel="stylesheet" href="css/food.css?version=0.1">
+    <title>Leanne's Introduction</title>
+    <link rel="stylesheet" href="css/mystyle.css">
 </head>
-<body>
 
-<h1>Vue Example</h1>
+<body class="page">
+    
+<table class="site-header">
+    <tr>
+        <td>
+            <font class="serif pink size-6">
+                <b>leanne's space ♡</b>
+            </font>
+            <br>
+            <font class="sans soft size-3">
+                An introduction of who I am and what I love
+            </font>
+        </td>
+    </tr>
+</table>
 
-<p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+<br>
 
-<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 
-<div id="app">
-  Hello
-</div>
+<nav class="site-nav">
+    <a href="#home"><span class="soft">♡ Home</span></a>
+    <a href="#about"><span class="soft">♡ About Me</span></a>
+    <a href="#education"><span class="soft">♡ Education</span></a>
+    <a href="#course"><span class="soft">♡ Course</span></a>
+    <a href="#experience"><span class="soft">♡ Experience</span></a>
+    <a href="#hobbies"><span class="soft">♡ Hobbies</span></a>
+    <a href="#goals"><span class="soft">♡ Goals</span></a>
+    <a href="#gallery"><span class="soft">♡ Gallery</span></a>
+</nav>
 
-<div id="app2">
-  <div>
-    <figure v-for="x in manyFoods">
-      <img v-bind:src="x.url">
-      <figcaption>{{ x.name }}</figcaption>
-    </figure>
-  </div>
-  
-<script src="js/vue.js"></script>
-<script src="js/food.js"></script>
 
-<h1>Joei Leanne Abiog </h1>
+<br><br>
 
-<div class="container">
-  <div>1 About Me<br>
- ( Do not include birthdate / age / contact information)<br>
-  </div>
+<a name="home"></a>
 
-  <div>2 Education / Achievements<br>
-    <div class="container_flex">
-        Course  BS Computer Science  <br>
-        </div>
-  </div>
+<table class="home-section">
+    <tr>
+        <td>
+            <font class="sans eyebrow size-2">
+                <b>WELCOME TO MY SPACE</b>
+            </font>
 
-  <div>3  IT Experience<br>
-NAMFREL UI / UX and Web Development <br>
-  </div>  
-  
-  <div>4 Hobbies & Interests<br>
-  Dancing<br>
-  Playing Video Games<br>
-  </div>
-</div>  
-</body>
+            <h1>
+                <font class="serif light">
+                    Hello there!<br>
+                    I'm Leanne.
+                </font>
+            </h1>
+
+            <font class="sans soft size-3">
+                Welcome to my personal space. This website
+                is a personal introduction to who I am,
+                what I enjoy, and what I'm currently working towards.
+            </font>
+
+            <br><br>
+
+            <font class="serif pink size-4">
+                Nice to meet you ♡
+            </font>
+        </td>
+
+        <td>
+            <img src="images/leanne_profile.jpg"
+                 alt="A photo of Leanne"
+                 class="profile-image">
+        </td>
+    </tr>
+</table>
+
+<br><br>
+
+<a name="about"></a>
+
+<table class="about-section">
+    <tr>
+        <td>
+            <font class="sans eyebrow size-2">
+                WHO'S LEANNE?
+            </font>
+
+            <h2>
+                <font class="serif pink">
+                    About Me
+                </font>
+            </h2>
+
+            <hr>
+
+            <font class="sans soft size-3">
+                Hello! My name is
+                <font class="pink"><b>Joei Leanne C. Abiog</b></font>.
+                The people around me call me
+                <font class="pink"><b>Joei or Leanne</b></font>.
+                I am a
+                <font class="pink"><b>2nd year student</b></font>
+                who enjoys learning new things, exploring
+                different interests, and discovering
+                new opportunities.
+
+                <br><br>
+
+                I live by the saying,
+                <font class="pink"><b><i>"Take the risk or lose the chance."</i></b></font>
+                After all, how would we know what we're capable
+                of or what opportunities await us if we never
+                take the chance to try?
+            </font>
+        </td>
+    </tr>
+</table>
+
+<a name="education"></a>
+
+<table class="education-heading">
+    <tr>
+        <td>
+            <font class="sans eyebrow size-2">
+                MY ACADEMIC JOURNEY
+            </font>
+
+            <h2>
+                <font class="serif pink">
+                    Education
+                </font>
+            </h2>
+        </td>
+    </tr>
+</table>
+
+<table class="education-table">
+
+    <tr>
+        <th><font class="light">LEVEL</font></th>
+        <th><font class="light">SCHOOL &amp; STRAND / COURSE</font></th>
+    </tr>
+
+    <tr>
+        <td>Senior High School (2023 - 2025)</td>
+        <td>
+            Asia Pacific College - Science, Technology, Engineering,
+            and Mathematics (Specialized in Information Technology)
+        </td>
+    </tr>
+
+    <tr>
+        <td>College (2025 - Present)</td>
+        <td>Asia Pacific College - Bachelor of Science in Computer Science</td>
+    </tr>
+
+</table>
+
+<br>
+
+<table class="achievements-section">
+    <tr>
+        <td>
+            <font class="serif pink">
+                <h2>Achievements &amp; Recognition</h2>
+            </font>
+
+            <hr>
+
+            <font class="sans pink size-4">
+                <b>Senior High School</b>
+            </font>
+
+            <font class="sans soft size-3">
+                <ul>
+                    <li>Graduated with High Honors</li>
+                    <li>Created tRAMSport, a web-based app to track Asia Pacific College's shuttle service.</li>
+                    <li>Deputy Board Secretary of APC SOAR - SHS for A.Y. 2024 - 2025</li>
+                </ul>
+            </font>
+
+            <br>
+
+            <font class="sans pink size-4">
+                <b>College</b>
+            </font>
+
+            <font class="sans soft size-3">
+                <ul>
+                    <li>With Honors A.Y. 2025-2026</li>
+                    <li>Part of the APC-NAMFREL 2026 Web Development &amp; UI/UX Team</li>
+                    <li>President of APC Pet Society for A.Y. 2026-2027</li>
+                    <li>Relations Head of APC SOAR &amp; APC-Microsoft Community for A.Y. 2026 - 2027</li>
+                </ul>
+            </font>
+        </td>
+    </tr>
+</table>
+
+<br><br>
+
+<a name="course"></a>
+
+<table class="course-section">
+    <tr>
+        <td>
+            <font class="sans eyebrow size-2">
+                WHAT I STUDY
+            </font>
+
+            <h2>
+                <font class="serif pink">
+                    My Course
+                </font>
+            </h2>
+
+            <hr>
+
+            <h3>
+                <font class="serif pink">
+                    Computer Science ♡
+                </font>
+            </h3>
+
+            <font class="sans soft size-3">
+                I am currently taking
+                <font class="pink"><b>Bachelor of Science in Computer Science</b></font>.
+                Through this course, I learn about programming,
+                technology, problem-solving, and software development.
+            </font>
+        </td>
+    </tr>
+</table>
+
+<br><br>
+
+<a name="experience"></a>
+
+<table class="experience-section">
+    <tr>
+        <td>
+            <font class="sans eyebrow size-2">
+                MY TECHNICAL SKILLS
+            </font>
+
+            <h2>
+                <font class="serif pink">
+                    Technical Experience
+                </font>
+            </h2>
+
+            <hr>
+
+            <font class="sans soft size-3">
+                <ul>
+                    <li>Basic knowledge of HTML, CSS, JavaScript, Java, and Python.</li>
+                    <li>Working with databases and SQL</li>
+                    <li>Creating simple websites and projects</li>
+                </ul>
+            </font>
+        </td>
+    </tr>
+</table>
+
+<br><br>
+
+<a name="hobbies"></a>
+
+<table class="hobbies-section">
+    <tr>
+        <td colspan="2">
+            <font class="sans eyebrow size-2">
+                THINGS I ENJOY
+            </font>
+
+            <h2>
+                <font class="serif pink">
+                    Hobbies &amp; Interests
+                </font>
+            </h2>
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            <h3>
+                <font class="serif pink">
+                    My Hobbies ♡
+                </font>
+            </h3>
+
+            <font class="soft sans">
+                <ul>
+                    <li>Dancing <i>(Femme and Contemporary)</i></li>
+                    <li>Watching movies and series</li>
+                    <li>Exploring cafes, exhibits, and museums</li>
+                    <li>Playing Video Games</li>
+                    <li>Making Matcha, Hojicha, &amp; Coffee <i>(I'm a part-time barista!)</i></li>
+                </ul>
+            </font>
+        </td>
+
+        <td>
+            <h3>
+                <font class="serif pink">
+                    My Likes ♡
+                </font>
+            </h3>
+
+            <font class="soft sans">
+                <ul>
+                    <li>Anything related to art</li>
+                    <li>Matcha, Hojicha, &amp; Coffee</li>
+                    <li>Animals &amp; Flowers <i>(especially Lilies)</i></li>
+                    <li>Taking photos <i>(i LOVE photobooths &amp; shoots)</i></li>
+                    <li>Dating Shows and RomComs</li>
+                </ul>
+            </font>
+        </td>
+    </tr>
+</table>
+
+<br><br>
+
+<a name="goals"></a>
+
+<table class="goals-section">
+    <tr>
+        <td>
+            <font class="sans eyebrow size-2">
+                WHAT I'M WORKING HARD FOR
+            </font>
+
+            <h2>
+                <font class="serif pink">
+                    Goals in Life &amp; Dreams
+                </font>
+            </h2>
+
+            <hr>
+
+            <font class="sans soft size-3">
+                My goal is to become a successful developer working and living
+                in Japan. I also hope to travel around the world, experience
+                different cultures, and create meaningful memories.
+            </font>
+
+            <br><br>
+
+            <center>
+                <font class="serif pink size-4">
+                    <i>“Make room for the impossible.
+                        The world is bigger than your comfort zone."</i>
+                </font>
+            </center>
+        </td>
+    </tr>
+</table>
+
+<br><br>
+
+<a name="gallery"></a>
+
+<table class="gallery-section">
+    <tr>
+        <td>
+            <font class="sans eyebrow size-2">
+                MY FAVORITE MOMENTS
+            </font>
+
+            <h2>
+                <font class="serif pink">
+                    Leanne's Gallery
+                </font>
+            </h2>
+
+            <font class="sans soft size-3">
+                A collection of me and things I love doing ♡
+            </font>
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+
+            <video class="gallery-video" controls>
+                <source src="videos/contemporary.mp4" type="video/mp4">
+            </video>
+
+            <video class="gallery-video" controls>
+                <source src="videos/femme.mp4" type="video/mp4">
+            </video>
+
+            <video class="gallery-video" controls>
+                <source src="videos/female_dancehall.mp4" type="video/mp4">
+            </video>
+
+            <br><br>
+
+            <img src="images/exhibit_one.jpg"
+                 alt="Exhibit photo number 1"
+                 class="gallery-image">
+
+            &emsp;
+
+            <img src="images/flowers.jpg"
+                 alt="Flowers photo - Lilies"
+                 class="gallery-image">
+
+            &emsp;
+
+            <img src="images/exhibit_two.jpg"
+                 alt="Exhibit photo number 2"
+                 class="gallery-image">
+
+            <br><br>
+
+            <img src="images/photobooth_one.jpg"
+                 alt="Photobooth with Gwen"
+                 class="gallery-image">
+
+            &emsp;
+
+            <img src="images/photobooth_two.jpg"
+                 alt="Photobooth with Veris &amp; Euni"
+                 class="gallery-image">
+
+            &emsp;
+
+            <img src="images/photobooth_three.jpg"
+                 alt="Photobooth with Ash"
+                 class="gallery-image">
+
+            <br><br>
+
+            <img src="images/dance.jpg"
+                 alt="Photo after our dance performance"
+                 class="gallery-image">
+
+            &emsp;
+
+            <img src="images/photobooth_four.jpg"
+                 alt="Photobooth with Pen, Sai, and Wayne"
+                 class="gallery-image">
+
+            &emsp;
+
+            <img src="images/host.jpg"
+                 alt="Photo of me hosting with veris"
+                 class="gallery-image">
+
+            <br><br>
+
+            <img src="images/egg_coffee.jpg"
+                 alt="Photo of the egg coffee I made"
+                 class="gallery-image">
+
+            &emsp;
+
+            <img src="images/barista.jpg"
+                 alt="Photo of me working as a barista"
+                 class="gallery-image">
+
+            &emsp;
+
+            <img src="images/hojicha_cream_cheese.jpg"
+                 alt="Photo of the hojicha cream cheese I made"
+                 class="gallery-image">
+
+        </td>
+    </tr>
+</table>
+
+<br><br>
+
+<table class="site-footer">
+    <tr>
+        <td>
+            <font class="serif pink size-4">
+                made with love ♡
+            </font>
+
+            <br><br>
+
+            <font class="sans soft size-2">
+                © 2026 Leanne's Portfolio
+            </font>
+
+            <br><br>
+
+            <a href="#home">
+                <font class="pink">Back to Top ↑</font>
+            </a>
+        </td>
+    </tr>
+</table>
+
 </body>
 </html>
