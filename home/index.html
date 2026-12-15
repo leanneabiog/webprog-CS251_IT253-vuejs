@@ -11,6 +11,26 @@
 </head>
 
 <body data-bs-spy="scroll" data-bs-target="#navLinks" data-bs-offset="110" tabindex="0">
+<h1>Vue Example</h1>
+
+<p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+<div id="app">
+  {{ message }}
+</div>
+
+<div id="app2">
+  <div>
+    <figure v-for="x in manyFoods">
+      <img v-bind:src="x.url">
+      <figcaption>{{ x.name }}</figcaption>
+    </figure>
+  </div>
+  
+<script src="js/vue.js"></script>
+<script src="js/food.js"></script>
 <div id="progress"></div>
 
 <nav class="navbar navbar-expand-lg fixed-top site-nav">
